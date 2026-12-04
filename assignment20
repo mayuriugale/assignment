@@ -1,0 +1,33 @@
+Assignment 20 -- Pattern Programs
+Overview
+This assignment contains five C pattern-printing problems. Each program accepts the number of rows and columns from the user and displays the corresponding pattern.
+Programs
+1. Diagonal # Pattern
+Print * in the grid and place # on the diagonal running from the top-right to the bottom-left.
+Example input: 4 4
+*   *   *   #
+*   *   #   *
+*   #   *   *
+#   *   *   *
+2. Diagonal # and @ Pattern
+Print * as the default character, # on the diagonal from top-right to bottom-left, and @ in the region below that diagonal as shown in the assignment.
+Example input: 4 4
+*   *   *   #
+*   *   #   @
+*   #   @   @
+#   @   @   @
+3. Border and Diagonal * Pattern
+For a 6 × 6 grid, print * along the outer border and the diagonals; leave the other positions blank.
+4. Border, Diagonal, # and $ Pattern
+For a 6 × 6 grid, print * along the border, use # in the upper-left inner region, and $ in the lower-right inner region, following the assignment's sample.
+5. Number Pattern
+Print the number pattern shown in the assignment. The sample uses input 4 4 and displays values from 1 through 5.
+Program Structure
+Each C program follows the assignment's layout: - Pattern(int iRow, int iCol) contains the pattern logic. - main() reads rows and columns using scanf. - main() calls Pattern(iValue1, iValue2).
+How to Compile and Run
+Using GCC in the terminal:
+gcc Pattern.c -o Myexe
+.\Myexe
+Enter the row and column values when prompted.
+Note
+Match the symbols and spacing with the original assignment sheet when checking output.
